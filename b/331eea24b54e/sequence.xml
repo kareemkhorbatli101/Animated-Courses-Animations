@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  PILOT SHOWCASE - one <frame>, everything inside it.
+  Every element below the app does not know (params, output, timing, captions, cue, render, svq:video,
+  a second <svg variant=...>) is IGNORED by CreateVideoFromText.html: it still opens this file and plays
+  the frame's own svg. Names avoid every alias the app reads (02_FORMAT.md D).
+-->
+<svgSequence schemaVersion="3.0" title="One frame, many voices" defaultDuration="3000" smil="svgseq1">
+  <params>
+    <param name="learner" default="Sam"/>
+    <param name="learnerVoice" default="en_US-ryan-medium"/>
+    <param name="accent" default="#58a6ff"/>
+    <param name="quality" default="standard"/>
+  </params>
+
+  <output width="1920" height="1080" fps="30" background="#0e1116" fit="contain" voiceQuality="standard">
+    <variant id="vertical" width="1080" height="1920"/>
+    <variant id="square" width="1080" height="1080"/>
+  </output>
+  <timing speechLead="300" speechTrail="500" cueGap="350" animationClock="frame"/>
+  <captions show="speech translation"/>
+
+  <voiceProfile id="narrator" displayName="Narrator" gender="female" lang="en-GB">
+    <render quality="draft"    engine="sapi"  voice="Microsoft Zira Desktop"/>
+    <render quality="standard" engine="piper" voice="en_GB-cori-medium" noise="0"/>
+    <render quality="high"     engine="piper" voice="en_GB-cori-high"   noise="0"/>
+  </voiceProfile>
+  <voiceProfile id="learner" displayName="Lina" engine="piper" voice="en_US-amy-medium" noise="0"/>
+  <voiceProfile id="arabic" displayName="Arabic voice" gender="male" lang="ar" engine="piper" voice="ar_JO-kareem-medium" noise="0"/>
+
+  <frame id="f1" label="Everything in one frame" duration="auto">
+    <cue id="c1" speakerRef="narrator" speech="Hello Lina. This whole video is one single frame."
+         translation="مرحباً Lina. هذا الفيديو كلّه إطار واحد."/>
+    <cue id="c2" speakerRef="learner" speech="So everything happens inside one picture?"
+         translation="إذن، كل شيء يحدث داخل صورة واحدة؟"/>
+    <cue id="c3" speakerRef="narrator" speech="Yes. The clip on the right is playing inside the animation, and it moves with it."
+         translation="نعم. المقطع على اليمين يعمل داخل الرسوم المتحركة ويتحرك معها."/>
+    <cue id="c4" speakerRef="arabic" speech="كل ما في هذا الفيديو محسوب مسبقاً، إطاراً بإطار."
+         translation="Everything in this video is computed in advance, frame by frame."/>
+    <cue id="c5" speakerRef="narrator" speech="Rewind it, speed it up, or step through it frame by frame. The picture is always the same."
+         translation="يمكن إرجاعه أو تسريعه أو التنقل فيه إطاراً بإطار، والصورة هي نفسها دائماً."/>
+
+    <!-- LANDSCAPE (the app shows this one: it is the first svg) -->
+    <svg xmlns="http://www.w3.org/2000/svg" xmlns:svq="urn:svgseq:3" viewBox="0 0 1920 1080" width="1920" height="1080">
+      <rect width="1920" height="1080" fill="#0e1116"/>
+      <!-- the top-left corner is the owner badge's (about 30..425 x 30..136 on a 1920 frame), so the title starts right of it -->
+      <text x="470" y="100" font-family="Arial, sans-serif" font-size="64" font-weight="700" fill="#f778ba">One frame. Five voices. No clock.</text>
+      <text x="470" y="160" font-family="Arial, sans-serif" font-size="34" fill="#a9b4c0">made for Lina</text>
+      <!-- one row per cue: label lights up while its cue speaks; the bar grows for exactly the cue's length -->
+      <g font-family="Arial, sans-serif" font-size="34" fill="#e6edf3">
+        <g opacity="0.35"><text x="80" y="300">Narrator</text>
+          <animate attributeName="opacity" values="0.35;1" begin="cue:c1" dur="200ms" fill="freeze"/>
+          <animate attributeName="opacity" values="1;0.35" begin="cue:c1.end" dur="300ms" fill="freeze"/></g>
+        <rect x="330" y="272" width="0" height="34" rx="8" fill="#f778ba">
+          <animate attributeName="width" from="0" to="640" begin="cue:c1" dur="cue:c1.dur" fill="freeze"/></rect>
+        <g opacity="0.35"><text x="80" y="380">Lina</text>
+          <animate attributeName="opacity" values="0.35;1" begin="cue:c2" dur="200ms" fill="freeze"/>
+          <animate attributeName="opacity" values="1;0.35" begin="cue:c2.end" dur="300ms" fill="freeze"/></g>
+        <rect x="330" y="352" width="0" height="34" rx="8" fill="#3fb950">
+          <animate attributeName="width" from="0" to="640" begin="cue:c2" dur="cue:c2.dur" fill="freeze"/></rect>
+        <g opacity="0.35"><text x="80" y="460">Narrator</text>
+          <animate attributeName="opacity" values="0.35;1" begin="cue:c3" dur="200ms" fill="freeze"/>
+          <animate attributeName="opacity" values="1;0.35" begin="cue:c3.end" dur="300ms" fill="freeze"/></g>
+        <rect x="330" y="432" width="0" height="34" rx="8" fill="#f778ba">
+          <animate attributeName="width" from="0" to="640" begin="cue:c3" dur="cue:c3.dur" fill="freeze"/></rect>
+        <g opacity="0.35"><text x="80" y="540">Arabic voice</text>
+          <animate attributeName="opacity" values="0.35;1" begin="cue:c4" dur="200ms" fill="freeze"/>
+          <animate attributeName="opacity" values="1;0.35" begin="cue:c4.end" dur="300ms" fill="freeze"/></g>
+        <rect x="330" y="512" width="0" height="34" rx="8" fill="#e8b418">
+          <animate attributeName="width" from="0" to="640" begin="cue:c4" dur="cue:c4.dur" fill="freeze"/></rect>
+        <g opacity="0.35"><text x="80" y="620">Narrator</text>
+          <animate attributeName="opacity" values="0.35;1" begin="cue:c5" dur="200ms" fill="freeze"/>
+          <animate attributeName="opacity" values="1;0.35" begin="cue:c5.end" dur="300ms" fill="freeze"/></g>
+        <rect x="330" y="592" width="0" height="34" rx="8" fill="#f778ba">
+          <animate attributeName="width" from="0" to="640" begin="cue:c5" dur="cue:c5.dur" fill="freeze"/></rect>
+      </g>
+      <!-- a video INSIDE the animation: it slides in when cue c3 starts and starts playing at that moment -->
+      <g transform="translate(2100 260)">
+        <animateTransform attributeName="transform" type="translate" values="2100 260;1160 260" begin="cue:c3" dur="900ms" fill="freeze"/>
+        <rect x="-12" y="-12" width="664" height="384" rx="14" fill="#1f262e" stroke="#f778ba" stroke-width="4"/>
+        <svq:video href="assets/clip.mp4" x="0" y="0" width="640" height="360" begin="cue:c3" clipBegin="0" loop="true"/>
+      </g>
+      <!-- music on the beat: 90 bpm = 667 ms -->
+      <g transform="translate(1160 760)">
+        <text x="0" y="0" font-family="Arial, sans-serif" font-size="80" fill="#e8b418">&#9835;
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 -24;0 0" begin="0s" dur="667ms" repeatCount="indefinite"/></text>
+        <text x="110" y="-10" font-family="Arial, sans-serif" font-size="30" fill="#a9b4c0">projectAudio, rendered offline</text>
+      </g>
+      <!-- a dot that crosses the screen over exactly the length of the speech -->
+      <circle r="10" fill="#f778ba">
+        <animateMotion path="M 80 1000 L 1840 1000" begin="cue:c1" dur="cue:c5.end" fill="freeze"/></circle>
+    </svg>
+
+    <!-- VERTICAL: same cues, same video, laid out for a phone -->
+    <svg variant="vertical" xmlns="http://www.w3.org/2000/svg" xmlns:svq="urn:svgseq:3" viewBox="0 0 1080 1920" width="1080" height="1920">
+      <rect width="1080" height="1920" fill="#0e1116"/>
+      <text x="540" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="58" font-weight="700" fill="#f778ba">One frame.</text>
+      <text x="540" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="58" font-weight="700" fill="#f778ba">Five voices. No clock.</text>
+      <text x="540" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#a9b4c0">made for Lina</text>
+      <g transform="translate(60 -700)">
+        <animateTransform attributeName="transform" type="translate" values="60 -700;60 360" begin="cue:c3" dur="900ms" fill="freeze"/>
+        <rect x="-12" y="-12" width="984" height="564" rx="18" fill="#1f262e" stroke="#f778ba" stroke-width="5"/>
+        <svq:video href="assets/clip.mp4" x="0" y="0" width="960" height="540" begin="cue:c3" clipBegin="0" loop="true"/>
+      </g>
+      <g font-family="Arial, sans-serif" font-size="36" fill="#e6edf3">
+        <rect x="60" y="990" width="0" height="40" rx="10" fill="#f778ba"><animate attributeName="width" from="0" to="960" begin="cue:c1" dur="cue:c1.dur" fill="freeze"/></rect>
+        <rect x="60" y="1060" width="0" height="40" rx="10" fill="#3fb950"><animate attributeName="width" from="0" to="960" begin="cue:c2" dur="cue:c2.dur" fill="freeze"/></rect>
+        <rect x="60" y="1130" width="0" height="40" rx="10" fill="#f778ba"><animate attributeName="width" from="0" to="960" begin="cue:c3" dur="cue:c3.dur" fill="freeze"/></rect>
+        <rect x="60" y="1200" width="0" height="40" rx="10" fill="#e8b418"><animate attributeName="width" from="0" to="960" begin="cue:c4" dur="cue:c4.dur" fill="freeze"/></rect>
+        <rect x="60" y="1270" width="0" height="40" rx="10" fill="#f778ba"><animate attributeName="width" from="0" to="960" begin="cue:c5" dur="cue:c5.dur" fill="freeze"/></rect>
+      </g>
+      <text x="540" y="1420" text-anchor="middle" font-family="Arial, sans-serif" font-size="90" fill="#e8b418">&#9835;
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -24;0 0" begin="0s" dur="667ms" repeatCount="indefinite"/></text>
+    </svg>
+  </frame>
+
+  <projectAudio sampleRate="48000" bitDepth="24" bpmBase="90" ppq="960">
+    <tempoMap><tempo atBeat="0" bpm="90" curve="step"/></tempoMap>
+    <meterMap><meter atBeat="0" num="4" den="4"/></meterMap>
+    <orchestra>
+      <instrument id="i_keys" family="keys" name="Soft keys" renderMode="hybrid" midiChannel="1" transpose="0"><range low="C3" high="C6"/></instrument>
+      <instrument id="i_pad" family="strings" name="Pad" renderMode="hybrid" midiChannel="2" transpose="0"><range low="C2" high="C5"/></instrument>
+    </orchestra>
+    <mix targetLufs="-18" truePeakDb="-1.0"><buses><bus id="master" role="master"/><bus id="music" role="music" parent="master"/></buses></mix>
+    <tracks>
+      <track id="t_melody" instrumentRef="i_keys" busRef="music" gainDb="-4" pan="0.2">
+        <region id="r_melody" startBeat="0" lengthBeat="16" frameLinkMode="lockStart" frameRef="f1">
+          <notes>
+            <note id="m1"  pitch="D4" midi="62" startBeat="0"   durationBeat="1"   velocity="90" articulation="legato"/>
+            <note id="m2"  pitch="F4" midi="65" startBeat="1"   durationBeat="1"   velocity="84" articulation="legato"/>
+            <note id="m3"  pitch="A4" midi="69" startBeat="2"   durationBeat="1.5" velocity="92" articulation="legato"/>
+            <note id="m4"  pitch="G4" midi="67" startBeat="3.5" durationBeat="0.5" velocity="80" articulation="staccato"/>
+            <note id="m5"  pitch="F4" midi="65" startBeat="4"   durationBeat="2"   velocity="86" articulation="tenuto"/>
+            <note id="m6"  pitch="E4" midi="64" startBeat="6"   durationBeat="1"   velocity="82" articulation="legato"/>
+            <note id="m7"  pitch="D4" midi="62" startBeat="7"   durationBeat="1"   velocity="78" articulation="legato"/>
+            <note id="m8"  pitch="A4" midi="69" startBeat="8"   durationBeat="1"   velocity="90" articulation="marcato"/>
+            <note id="m9"  pitch="C5" midi="72" startBeat="9"   durationBeat="1.5" velocity="94" articulation="legato"/>
+            <note id="m10" pitch="A4" midi="69" startBeat="10.5" durationBeat="0.5" velocity="80" articulation="staccato"/>
+            <note id="m11" pitch="G4" midi="67" startBeat="11"  durationBeat="1"   velocity="84" articulation="legato"/>
+            <note id="m12" pitch="F4" midi="65" startBeat="12"  durationBeat="1"   velocity="82" articulation="legato"/>
+            <note id="m13" pitch="E4" midi="64" startBeat="13"  durationBeat="1"   velocity="80" articulation="legato"/>
+            <note id="m14" pitch="D4" midi="62" startBeat="14"  durationBeat="2"   velocity="88" articulation="tenuto"/>
+          </notes>
+        </region>
+      </track>
+      <track id="t_pad" instrumentRef="i_pad" busRef="music" gainDb="-10" pan="-0.2">
+        <region id="r_pad" startBeat="0" lengthBeat="16" frameLinkMode="lockStart" frameRef="f1">
+          <notes>
+            <note id="p1" pitch="D3" midi="50" startBeat="0"  durationBeat="4" velocity="70" articulation="legato"/>
+            <note id="p2" pitch="A2" midi="45" startBeat="4"  durationBeat="4" velocity="70" articulation="legato"/>
+            <note id="p3" pitch="F3" midi="53" startBeat="8"  durationBeat="4" velocity="70" articulation="legato"/>
+            <note id="p4" pitch="D3" midi="50" startBeat="12" durationBeat="4" velocity="70" articulation="legato"/>
+          </notes>
+        </region>
+      </track>
+    </tracks>
+  </projectAudio>
+</svgSequence>

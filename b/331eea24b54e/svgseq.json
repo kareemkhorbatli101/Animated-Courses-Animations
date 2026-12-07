@@ -1,0 +1,17 @@
+{
+ "format": "svgseq-bundle-1",
+ "xml": "sequence.xml",
+ "audio": "audio.m4a",
+ "timeline": "timeline.json",
+ "speech": "speech.json",
+ "poster": "poster.png",
+ "badge": "badge.png",
+ "variant": "",
+ "params": {
+  "learner": "Lina",
+  "learnerVoice": "en_US-amy-medium",
+  "accent": "#f778ba",
+  "quality": "standard"
+ },
+ "title": "One frame, many voices"
+}

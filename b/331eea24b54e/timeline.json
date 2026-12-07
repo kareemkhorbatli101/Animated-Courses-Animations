@@ -1,0 +1,135 @@
+{
+ "version": "svgseq-pilot-0.1",
+ "totalMs": 25322.895833333332,
+ "fps": 30,
+ "frames": [
+  {
+   "index": 0,
+   "frameId": "f1",
+   "label": "Everything in one frame",
+   "start": 0,
+   "length": 25322.895833333332,
+   "cues": [
+    {
+     "id": "c1",
+     "key": "0:c1",
+     "start": 300,
+     "end": 3423.9166666666665,
+     "dur": 3123.9166666666665,
+     "text": "Hello Lina. This whole video is one single frame.",
+     "translation": "مرحباً Lina. هذا الفيديو كلّه إطار واحد.",
+     "speaker": "",
+     "voice": {
+      "engine": "piper",
+      "voice": "en_GB-cori-medium",
+      "lang": "en",
+      "quality": "standard",
+      "rate": 1,
+      "volume": 1,
+      "noise": "0",
+      "profile": "narrator"
+     }
+    },
+    {
+     "id": "c2",
+     "key": "0:c2",
+     "start": 3773.9166666666665,
+     "end": 6445.583333333333,
+     "dur": 2671.6666666666665,
+     "text": "So everything happens inside one picture?",
+     "translation": "إذن، كل شيء يحدث داخل صورة واحدة؟",
+     "speaker": "",
+     "voice": {
+      "engine": "piper",
+      "voice": "en_US-amy-medium",
+      "lang": "en",
+      "quality": "profile",
+      "rate": 1,
+      "volume": 1,
+      "noise": "0",
+      "profile": "learner"
+     }
+    },
+    {
+     "id": "c3",
+     "key": "0:c3",
+     "start": 6795.583333333333,
+     "end": 13180.708333333332,
+     "dur": 6385.125,
+     "text": "Yes. The clip on the right is playing inside the animation, and it moves with it.",
+     "translation": "نعم. المقطع على اليمين يعمل داخل الرسوم المتحركة ويتحرك معها.",
+     "speaker": "",
+     "voice": {
+      "engine": "piper",
+      "voice": "en_GB-cori-medium",
+      "lang": "en",
+      "quality": "standard",
+      "rate": 1,
+      "volume": 1,
+      "noise": "0",
+      "profile": "narrator"
+     }
+    },
+    {
+     "id": "c4",
+     "key": "0:c4",
+     "start": 13530.708333333332,
+     "end": 18791.708333333332,
+     "dur": 5261,
+     "text": "كل ما في هذا الفيديو محسوب مسبقاً، إطاراً بإطار.",
+     "translation": "Everything in this video is computed in advance, frame by frame.",
+     "speaker": "",
+     "voice": {
+      "engine": "piper",
+      "voice": "ar_JO-kareem-medium",
+      "lang": "ar",
+      "quality": "profile",
+      "rate": 1,
+      "volume": 1,
+      "noise": "0",
+      "profile": "arabic"
+     }
+    },
+    {
+     "id": "c5",
+     "key": "0:c5",
+     "start": 19141.708333333332,
+     "end": 24822.895833333332,
+     "dur": 5681.1875,
+     "text": "Rewind it, speed it up, or step through it frame by frame. The picture is always the same.",
+     "translation": "يمكن إرجاعه أو تسريعه أو التنقل فيه إطاراً بإطار، والصورة هي نفسها دائماً.",
+     "speaker": "",
+     "voice": {
+      "engine": "piper",
+      "voice": "en_GB-cori-medium",
+      "lang": "en",
+      "quality": "standard",
+      "rate": 1,
+      "volume": 1,
+      "noise": "0",
+      "profile": "narrator"
+     }
+    }
+   ],
+   "animEnd": 25322.895833333332,
+   "declared": 100,
+   "speechEnd": 25322.895833333332,
+   "musicEnd": 11073.333333333334
+  }
+ ],
+ "musicSegments": [
+  {
+   "frame": 0,
+   "startMs": 300,
+   "stopMs": 11073.333333333334,
+   "b0": 0,
+   "b0Sec": 0
+  }
+ ],
+ "musicEvents": 18,
+ "output": {
+  "width": 1920,
+  "height": 1080,
+  "variant": ""
+ }
+}
