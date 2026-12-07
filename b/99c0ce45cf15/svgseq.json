@@ -1,0 +1,17 @@
+{
+ "format": "svgseq-bundle-1",
+ "xml": "sequence.xml",
+ "audio": "audio.m4a",
+ "timeline": "timeline.json",
+ "speech": "speech.json",
+ "poster": "poster.png",
+ "badge": "badge.png",
+ "variant": "vertical",
+ "params": {
+  "learner": "Sam",
+  "learnerVoice": "en_US-ryan-medium",
+  "accent": "#58a6ff",
+  "quality": "standard"
+ },
+ "title": "One frame, many voices"
+}
