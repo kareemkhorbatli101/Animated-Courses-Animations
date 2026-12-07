@@ -1,0 +1,237 @@
+{
+ "version": "svgseq-pilot-0.1",
+ "totalMs": 158797.69230769228,
+ "fps": 30,
+ "frames": [
+  {
+   "index": 0,
+   "frameId": "f001",
+   "label": "Title Card",
+   "start": 0,
+   "length": 3400,
+   "cues": [
+    {
+     "id": "speech",
+     "key": "0:speech",
+     "start": 150,
+     "end": 2412.1875,
+     "dur": 2262.1875,
+     "text": "Moonlight Sonata three-part half-minute study.",
+     "translation": "",
+     "speaker": "",
+     "voice": {
+      "engine": "piper",
+      "voice": "en_US-lessac-medium",
+      "lang": "en",
+      "quality": "default",
+      "rate": 1,
+      "volume": 1,
+      "noise": null,
+      "profile": ""
+     }
+    }
+   ],
+   "animEnd": 3400,
+   "declared": 3400,
+   "speechEnd": 2412.1875,
+   "musicEnd": 0
+  },
+  {
+   "index": 1,
+   "frameId": "f101",
+   "label": "Preview Opening Minute",
+   "start": 3400,
+   "length": 7000,
+   "cues": [
+    {
+     "id": "speech",
+     "key": "1:speech",
+     "start": 150,
+     "end": 4229.729166666666,
+     "dur": 4079.7291666666665,
+     "text": "First, the opening texture: calm, suspended, and pulse-driven.",
+     "translation": "",
+     "speaker": "",
+     "voice": {
+      "engine": "piper",
+      "voice": "en_US-lessac-medium",
+      "lang": "en",
+      "quality": "default",
+      "rate": 1,
+      "volume": 1,
+      "noise": null,
+      "profile": ""
+     }
+    }
+   ],
+   "animEnd": 7000,
+   "declared": 7000,
+   "speechEnd": 4229.729166666666,
+   "musicEnd": 0
+  },
+  {
+   "index": 2,
+   "frameId": "f002",
+   "label": "Opening Pulse Study",
+   "start": 10400,
+   "length": 67399.23076923077,
+   "cues": [],
+   "animEnd": 67399.23076923077,
+   "declared": 30000,
+   "speechEnd": 0,
+   "musicEnd": 67399.23076923077
+  },
+  {
+   "index": 3,
+   "frameId": "f102",
+   "label": "Preview Development Minute",
+   "start": 77799.23076923077,
+   "length": 7000,
+   "cues": [
+    {
+     "id": "speech",
+     "key": "3:speech",
+     "start": 150,
+     "end": 4309.520833333333,
+     "dur": 4159.520833333333,
+     "text": "Next, a darker development color with more tension and unstable gravity.",
+     "translation": "",
+     "speaker": "",
+     "voice": {
+      "engine": "piper",
+      "voice": "en_US-lessac-medium",
+      "lang": "en",
+      "quality": "default",
+      "rate": 1,
+      "volume": 1,
+      "noise": null,
+      "profile": ""
+     }
+    }
+   ],
+   "animEnd": 7000,
+   "declared": 7000,
+   "speechEnd": 4309.520833333333,
+   "musicEnd": 0
+  },
+  {
+   "index": 4,
+   "frameId": "f003",
+   "label": "Development Texture Study",
+   "start": 84799.23076923077,
+   "length": 30399.23076923077,
+   "cues": [],
+   "animEnd": 30399.23076923077,
+   "declared": 30000,
+   "speechEnd": 0,
+   "musicEnd": 30399.23076923077
+  },
+  {
+   "index": 5,
+   "frameId": "f103",
+   "label": "Preview Return Minute",
+   "start": 115198.46153846153,
+   "length": 7000,
+   "cues": [
+    {
+     "id": "speech",
+     "key": "5:speech",
+     "start": 150,
+     "end": 3564.7916666666665,
+     "dur": 3414.7916666666665,
+     "text": "Finally, a brighter return with a clearer ascent toward cadence.",
+     "translation": "",
+     "speaker": "",
+     "voice": {
+      "engine": "piper",
+      "voice": "en_US-lessac-medium",
+      "lang": "en",
+      "quality": "default",
+      "rate": 1,
+      "volume": 1,
+      "noise": null,
+      "profile": ""
+     }
+    }
+   ],
+   "animEnd": 7000,
+   "declared": 7000,
+   "speechEnd": 3564.7916666666665,
+   "musicEnd": 0
+  },
+  {
+   "index": 6,
+   "frameId": "f004",
+   "label": "Return and Cadence Study",
+   "start": 122198.46153846153,
+   "length": 30399.230769230762,
+   "cues": [],
+   "animEnd": 30399.230769230762,
+   "declared": 30000,
+   "speechEnd": 0,
+   "musicEnd": 30399.230769230762
+  },
+  {
+   "index": 7,
+   "frameId": "f999",
+   "label": "Conclusion",
+   "start": 152597.69230769228,
+   "length": 6200,
+   "cues": [
+    {
+     "id": "speech",
+     "key": "7:speech",
+     "start": 150,
+     "end": 4623.75,
+     "dur": 4473.75,
+     "text": "End of three-part Moonlight study: opening, development, and return cadence.",
+     "translation": "",
+     "speaker": "",
+     "voice": {
+      "engine": "piper",
+      "voice": "en_US-lessac-medium",
+      "lang": "en",
+      "quality": "default",
+      "rate": 1,
+      "volume": 1,
+      "noise": null,
+      "profile": ""
+     }
+    }
+   ],
+   "animEnd": 6200,
+   "declared": 6200,
+   "speechEnd": 4623.75,
+   "musicEnd": 0
+  }
+ ],
+ "musicSegments": [
+  {
+   "frame": 2,
+   "startMs": 10550,
+   "stopMs": 77799.23076923077,
+   "b0": 8.833333333333334,
+   "b0Sec": 10.192307692307693
+  },
+  {
+   "frame": 4,
+   "startMs": 84949.23076923077,
+   "stopMs": 115198.46153846153,
+   "b0": 40.9,
+   "b0Sec": 47.192307692307686
+  },
+  {
+   "frame": 6,
+   "startMs": 122348.46153846153,
+   "stopMs": 152597.69230769228,
+   "b0": 72.96666666666667,
+   "b0Sec": 84.1923076923077
+  }
+ ],
+ "musicEvents": 169,
+ "output": {
+  "width": 1920,
+  "height": 1080,
+  "variant": ""
+ }
+}

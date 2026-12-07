@@ -1,0 +1,12 @@
+{
+ "format": "svgseq-bundle-1",
+ "xml": "sequence.xml",
+ "audio": "audio.m4a",
+ "timeline": "timeline.json",
+ "speech": "speech.json",
+ "poster": "poster.png",
+ "badge": "badge.png",
+ "variant": "",
+ "params": {},
+ "title": "Beethoven Moonlight - Three 30-Second Studies"
+}

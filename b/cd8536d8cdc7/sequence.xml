@@ -1,0 +1,602 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svgSequence schemaVersion="2.0" title="Beethoven Moonlight - Three 30-Second Studies" defaultDuration="3000" fps="30" width="1280" height="720">
+    <frame id="f001" duration="3400" label="Title Card" speech="Moonlight Sonata three-part half-minute study.">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+            <defs>
+                <linearGradient id="bgIntro" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0f1826"/>
+                    <stop offset="100%" stop-color="#1f2f47"/>
+                </linearGradient>
+            </defs>
+            <rect width="1280" height="720" fill="url(#bgIntro)"/>
+            <text x="640" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="62" fill="#f3efe6" font-weight="bold">Moonlight Sonata</text>
+            <text x="640" y="308" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#d6dde8">Three 30-Second SVG Music Studies</text>
+            <text x="640" y="374" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#b8c7db">Ludwig van Beethoven, Op. 27 No. 2 (Movement I)</text>
+            <text x="640" y="640" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#93a7c2">Opening character, dark development color, and return-cadence arc</text>
+            <text x="640" y="690" text-anchor="middle" direction="rtl" unicode-bidi="bidi-override" font-family="Noto Naskh Arabic, Amiri, serif" font-size="22" fill="#c8d6ea">دراسات مونلايت: ثلاث فقرات، ثلاثون ثانية لكل فقرة</text>
+            <g id="beethoven-portrait-f001" filter="drop-shadow(0 0 5px rgba(255,255,255,0.2))">
+                <rect x="20" y="20" width="180" height="200" fill="none" stroke="#a8bfdc" stroke-width="3" rx="4" opacity="1.0"/>
+                <image x="30" y="30" width="160" height="180" ref="beathoven.PNG" preserveAspectRatio="xMidYMid meet" opacity="1.0"/>
+            </g>
+        </svg>
+    </frame>
+
+    <frame id="f101" duration="7000" label="Preview Opening Minute" speech="First, the opening texture: calm, suspended, and pulse-driven.">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+            <defs>
+                <linearGradient id="bgPre1" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#12233a"/>
+                    <stop offset="100%" stop-color="#273f62"/>
+                </linearGradient>
+            </defs>
+            <rect width="1280" height="720" fill="url(#bgPre1)"/>
+            <text x="640" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#f1eadc" font-weight="bold">Study 1: Opening Pulse</text>
+            <text x="640" y="208" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#d2def0">A steady curved beat and restrained harmony</text>
+            <g id="beethoven-portrait-f101" filter="drop-shadow(0 0 5px rgba(255,255,255,0.2))">
+                <rect x="20" y="20" width="180" height="200" fill="none" stroke="#a7bfdc" stroke-width="3" rx="4" opacity="1.0"/>
+                <image x="30" y="30" width="160" height="180" ref="beathoven.PNG" preserveAspectRatio="xMidYMid meet" opacity="1.0"/>
+            </g>
+            <path d="M 200 440 C 360 350, 520 530, 680 440 C 840 350, 980 530, 1080 440" fill="none" stroke="#a7bfdc" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="200" cy="440" r="14" fill="#f4e8d0">
+                <animate attributeName="cx" values="200;1080;200" dur="7s" repeatCount="indefinite"/>
+            </circle>
+            <text x="640" y="690" text-anchor="middle" direction="rtl" unicode-bidi="bidi-override" font-family="Noto Naskh Arabic, Amiri, serif" font-size="22" fill="#d5e3f6">تمهيد: الطابع الافتتاحي الهادئ والنبض المنتظم</text>
+        </svg>
+    </frame>
+
+    <frame id="f002" duration="30000" label="Opening Pulse Study">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+            <defs>
+                <linearGradient id="bgPlay" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0b1422"/>
+                    <stop offset="100%" stop-color="#1a2740"/>
+                </linearGradient>
+                <radialGradient id="pulseGlow" cx="50%" cy="50%" r="60%">
+                    <stop offset="0%" stop-color="#e9dbc2" stop-opacity="0.95"/>
+                    <stop offset="100%" stop-color="#e9dbc2" stop-opacity="0"/>
+                </radialGradient>
+            </defs>
+
+            <rect width="1280" height="720" fill="url(#bgPlay)"/>
+            <text x="640" y="74" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#f7f1e4" font-weight="bold">Study 1 - Opening Character</text>
+            <text x="640" y="112" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#c9d6ea">Tempo: 52 BPM | Time: 4/4 | Duration: 30 seconds</text>
+
+            <g id="beethoven-portrait-f002" filter="drop-shadow(0 0 5px rgba(255,255,255,0.2))">
+                <rect x="20" y="20" width="180" height="200" fill="none" stroke="#a8bfdc" stroke-width="3" rx="4" opacity="1.0"/>
+                <image x="30" y="30" width="160" height="180" ref="beathoven.PNG" preserveAspectRatio="xMidYMid meet" opacity="1.0"/>
+            </g>
+
+            <g>
+                <path d="M 270 186 Q 430 152 590 186 Q 750 220 910 186" fill="none" stroke="#9eb6d8" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+                <circle cx="300" cy="186" r="7" fill="#f2e7cf">
+                    <animate attributeName="cx" values="300;900;300" dur="6s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="350" cy="176" r="4" fill="#d8c7a8" opacity="0.85">
+                    <animate attributeName="cy" values="176;196;176" dur="2.5s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="830" cy="196" r="5" fill="#d8c7a8" opacity="0.8">
+                    <animate attributeName="cy" values="196;174;196" dur="2.2s" repeatCount="indefinite"/>
+                </circle>
+            </g>
+
+            <path id="beatCurve" d="M 120 430 C 260 300, 420 560, 560 430 C 700 300, 860 560, 1000 430 C 1080 360, 1140 360, 1160 430"
+                  fill="none" stroke="#86a9d6" stroke-width="10" stroke-linecap="round" stroke-dasharray="26 16">
+                <animate attributeName="stroke-dashoffset" from="0" to="-42" dur="1.1538s" repeatCount="indefinite"/>
+            </path>
+
+            <circle cx="120" cy="430" r="28" fill="url(#pulseGlow)">
+                <animate attributeName="r" values="24;42;24" dur="1.1538s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0.65;0.95;0.65" dur="1.1538s" repeatCount="indefinite"/>
+                <animateMotion dur="1.1538s" repeatCount="indefinite" rotate="auto">
+                    <mpath href="#beatCurve"/>
+                </animateMotion>
+            </circle>
+
+            <circle cx="120" cy="430" r="10" fill="#f4e8d0">
+                <animateMotion dur="1.1538s" repeatCount="indefinite" rotate="auto">
+                    <mpath href="#beatCurve"/>
+                </animateMotion>
+            </circle>
+
+            <g transform="translate(1090 158)">
+                <rect x="-18" y="-12" width="104" height="190" rx="12" fill="#0e1a2a" stroke="#9cb8d8" stroke-width="2" opacity="0.82"/>
+                <path d="M 18 8 L 68 8 L 52 46 L 34 46 Z" fill="none" stroke="#dbe6f6" stroke-width="2"/>
+                <path d="M 34 130 L 52 130 L 68 168 L 18 168 Z" fill="none" stroke="#dbe6f6" stroke-width="2"/>
+                <rect x="35" y="18" width="16" height="24" fill="#f0e4c9">
+                    <animate attributeName="height" from="24" to="2" dur="30s" repeatCount="1" fill="freeze"/>
+                    <animate attributeName="y" from="18" to="40" dur="30s" repeatCount="1" fill="freeze"/>
+                </rect>
+                <rect x="35" y="146" width="16" height="2" fill="#f0e4c9">
+                    <animate attributeName="height" from="2" to="22" dur="30s" repeatCount="1" fill="freeze"/>
+                    <animate attributeName="y" from="146" to="126" dur="30s" repeatCount="1" fill="freeze"/>
+                </rect>
+                <line x1="43" y1="44" x2="43" y2="142" stroke="#f0e4c9" stroke-width="1.5" opacity="0.65"/>
+                <text x="43" y="184" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#dbe6f6">30s</text>
+            </g>
+
+            <text x="640" y="535" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#e8eef8">Regular beat pulse over a curved path</text>
+            <text x="640" y="576" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#c6d3e8">Moonlight Sonata, Movement I - opening character study</text>
+            <text x="640" y="608" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#a8bdd9">Educational reconstruction synced to frame-bound playback.</text>
+            <text x="640" y="690" text-anchor="middle" direction="rtl" unicode-bidi="bidi-override" font-family="Noto Naskh Arabic, Amiri, serif" font-size="22" fill="#d5e3f6">الدراسة الأولى: نبض افتتاحي هادئ</text>
+        </svg>
+    </frame>
+
+    <frame id="f102" duration="7000" label="Preview Development Minute" speech="Next, a darker development color with more tension and unstable gravity.">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+            <defs>
+                <linearGradient id="bgPre2" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#1a1530"/>
+                    <stop offset="100%" stop-color="#3a2455"/>
+                </linearGradient>
+            </defs>
+            <rect width="1280" height="720" fill="url(#bgPre2)"/>
+            <text x="640" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#f5eaff" font-weight="bold">Study 2: Dark Development Color</text>
+            <text x="640" y="208" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#dcccf0">More tension, denser vertical motion, and unstable pull</text>
+            <g opacity="0.82" stroke="#b896dc" stroke-width="3">
+                <line x1="220" y1="460" x2="440" y2="340"><animate attributeName="y2" values="340;390;340" dur="3.2s" repeatCount="indefinite"/></line>
+                <line x1="450" y1="470" x2="670" y2="330"><animate attributeName="y2" values="330;395;330" dur="2.7s" repeatCount="indefinite"/></line>
+                <line x1="680" y1="460" x2="900" y2="350"><animate attributeName="y2" values="350;400;350" dur="3.0s" repeatCount="indefinite"/></line>
+                <line x1="910" y1="470" x2="1060" y2="360"><animate attributeName="y2" values="360;402;360" dur="2.5s" repeatCount="indefinite"/></line>
+            </g>
+            <text x="640" y="690" text-anchor="middle" direction="rtl" unicode-bidi="bidi-override" font-family="Noto Naskh Arabic, Amiri, serif" font-size="22" fill="#e1d2f6">تمهيد: لون تطويري داكن وتوتر متصاعد</text>
+            <g id="beethoven-portrait-f102alt" filter="drop-shadow(0 0 5px rgba(255,255,255,0.2))">
+                <rect x="20" y="20" width="180" height="200" fill="none" stroke="#b896dc" stroke-width="3" rx="4" opacity="1.0"/>
+                <image x="30" y="30" width="160" height="180" ref="beathoven.PNG" preserveAspectRatio="xMidYMid meet" opacity="1.0"/>
+            </g>
+        </svg>
+    </frame>
+
+    <frame id="f003" duration="30000" label="Development Texture Study">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+            <defs>
+                <linearGradient id="bgDev" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#131126"/>
+                    <stop offset="55%" stop-color="#27183f"/>
+                    <stop offset="100%" stop-color="#3b2a59"/>
+                </linearGradient>
+                <radialGradient id="pulseGlowDev" cx="50%" cy="50%" r="60%">
+                    <stop offset="0%" stop-color="#ead9ff" stop-opacity="0.96"/>
+                    <stop offset="100%" stop-color="#ead9ff" stop-opacity="0"/>
+                </radialGradient>
+            </defs>
+
+            <rect width="1280" height="720" fill="url(#bgDev)"/>
+            <text x="640" y="74" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#f6eeff" font-weight="bold">Study 2 - Development Texture</text>
+            <text x="640" y="112" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#dbc9ef">Tempo: 52 BPM | Time: 4/4 | Duration: 30 seconds</text>
+
+            <g id="beethoven-portrait-f003" filter="drop-shadow(0 0 5px rgba(255,255,255,0.2))">
+                <rect x="20" y="20" width="180" height="200" fill="none" stroke="#cfb6ec" stroke-width="3" rx="4" opacity="1.0"/>
+                <image x="30" y="30" width="160" height="180" ref="beathoven.PNG" preserveAspectRatio="xMidYMid meet" opacity="1.0"/>
+            </g>
+
+            <g>
+                <path d="M 240 205 C 340 145, 500 250, 620 190 C 760 120, 920 240, 1030 175" fill="none" stroke="#c39de3" stroke-width="3" opacity="0.8">
+                    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+                             values="M 240 205 C 340 145, 500 250, 620 190 C 760 120, 920 240, 1030 175;
+                                     M 240 185 C 360 250, 500 130, 620 210 C 760 300, 920 170, 1030 215;
+                                     M 240 205 C 340 145, 500 250, 620 190 C 760 120, 920 240, 1030 175"/>
+                </path>
+                <g fill="#e6c9ff" opacity="0.75">
+                    <circle cx="300" cy="190" r="4"><animate attributeName="cy" values="190;230;190" dur="2.8s" repeatCount="indefinite"/></circle>
+                    <circle cx="470" cy="205" r="5"><animate attributeName="cy" values="205;165;205" dur="2.4s" repeatCount="indefinite"/></circle>
+                    <circle cx="650" cy="178" r="4"><animate attributeName="cy" values="178;232;178" dur="2.9s" repeatCount="indefinite"/></circle>
+                    <circle cx="810" cy="212" r="5"><animate attributeName="cy" values="212;170;212" dur="2.5s" repeatCount="indefinite"/></circle>
+                    <circle cx="980" cy="188" r="4"><animate attributeName="cy" values="188;230;188" dur="2.7s" repeatCount="indefinite"/></circle>
+                </g>
+            </g>
+
+            <path id="beatCurveDev" d="M 120 430 C 240 290, 420 590, 600 430 C 760 290, 920 590, 1080 430 C 1120 390, 1140 370, 1160 430"
+                  fill="none" stroke="#b9a0dc" stroke-width="10" stroke-linecap="round" stroke-dasharray="24 14">
+                <animate attributeName="stroke-dashoffset" from="0" to="-38" dur="1.1538s" repeatCount="indefinite"/>
+            </path>
+
+            <circle cx="120" cy="430" r="28" fill="url(#pulseGlowDev)">
+                <animate attributeName="r" values="24;44;24" dur="1.1538s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0.62;0.96;0.62" dur="1.1538s" repeatCount="indefinite"/>
+                <animateMotion dur="1.1538s" repeatCount="indefinite" rotate="auto">
+                    <mpath href="#beatCurveDev"/>
+                </animateMotion>
+            </circle>
+
+            <circle cx="120" cy="430" r="10" fill="#f0e4ff">
+                <animateMotion dur="1.1538s" repeatCount="indefinite" rotate="auto">
+                    <mpath href="#beatCurveDev"/>
+                </animateMotion>
+            </circle>
+
+            <g transform="translate(1090 158)">
+                <rect x="-18" y="-12" width="104" height="190" rx="12" fill="#1b1630" stroke="#cfb6ec" stroke-width="2" opacity="0.84"/>
+                <path d="M 18 8 L 68 8 L 52 46 L 34 46 Z" fill="none" stroke="#f0e6ff" stroke-width="2"/>
+                <path d="M 34 130 L 52 130 L 68 168 L 18 168 Z" fill="none" stroke="#f0e6ff" stroke-width="2"/>
+                <rect x="35" y="18" width="16" height="24" fill="#ecd9ff">
+                    <animate attributeName="height" from="24" to="2" dur="30s" repeatCount="1" fill="freeze"/>
+                    <animate attributeName="y" from="18" to="40" dur="30s" repeatCount="1" fill="freeze"/>
+                </rect>
+                <rect x="35" y="146" width="16" height="2" fill="#ecd9ff">
+                    <animate attributeName="height" from="2" to="22" dur="30s" repeatCount="1" fill="freeze"/>
+                    <animate attributeName="y" from="146" to="126" dur="30s" repeatCount="1" fill="freeze"/>
+                </rect>
+                <line x1="43" y1="44" x2="43" y2="142" stroke="#ecd9ff" stroke-width="1.5" opacity="0.7"/>
+                <text x="43" y="184" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#f0e6ff">30s</text>
+            </g>
+
+            <text x="640" y="535" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#efe8ff">Darker harmonic color and unstable vertical motion above the pulse</text>
+            <text x="640" y="576" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#d7c8ee">Moonlight Sonata, Movement I - development-inspired study</text>
+            <text x="640" y="608" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#b8a6d3">Educational reconstruction segment with enhanced visual complexity.</text>
+            <text x="640" y="690" text-anchor="middle" direction="rtl" unicode-bidi="bidi-override" font-family="Noto Naskh Arabic, Amiri, serif" font-size="22" fill="#e1d2f6">الدراسة الثانية: نسيج تطويري أكثر توتراً</text>
+        </svg>
+    </frame>
+
+    <frame id="f103" duration="7000" label="Preview Return Minute" speech="Finally, a brighter return with a clearer ascent toward cadence.">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+            <defs>
+                <linearGradient id="bgPre3" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#132b28"/>
+                    <stop offset="100%" stop-color="#2f4f45"/>
+                </linearGradient>
+            </defs>
+            <rect width="1280" height="720" fill="url(#bgPre3)"/>
+            <text x="640" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#eaf7ef" font-weight="bold">Study 3: Return and Cadence</text>
+            <text x="640" y="208" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#d0e6d7">Brighter contour, clearer direction, and rising closure</text>
+            <g id="beethoven-portrait-f103" filter="drop-shadow(0 0 5px rgba(255,255,255,0.2))">
+                <rect x="20" y="20" width="180" height="200" fill="none" stroke="#99bf9d" stroke-width="3" rx="4" opacity="1.0"/>
+                <image x="30" y="30" width="160" height="180" ref="beathoven.PNG" preserveAspectRatio="xMidYMid meet" opacity="1.0"/>
+            </g>
+            <g fill="#b9dec7" opacity="0.85">
+                <rect x="260" y="430" width="22" height="90"><animate attributeName="height" values="90;120;90" dur="2.1s" repeatCount="indefinite"/></rect>
+                <rect x="360" y="400" width="22" height="120"><animate attributeName="height" values="120;150;120" dur="2.3s" repeatCount="indefinite"/></rect>
+                <rect x="460" y="370" width="22" height="150"><animate attributeName="height" values="150;182;150" dur="2.0s" repeatCount="indefinite"/></rect>
+                <rect x="560" y="345" width="22" height="175"><animate attributeName="height" values="175;205;175" dur="2.5s" repeatCount="indefinite"/></rect>
+                <rect x="660" y="370" width="22" height="150"><animate attributeName="height" values="150;182;150" dur="2.2s" repeatCount="indefinite"/></rect>
+            </g>
+            <text x="640" y="690" text-anchor="middle" direction="rtl" unicode-bidi="bidi-override" font-family="Noto Naskh Arabic, Amiri, serif" font-size="22" fill="#d8efe0">تمهيد: عودة أكثر إشراقاً نحو القفلة</text>
+        </svg>
+    </frame>
+
+    <frame id="f004" duration="30000" label="Return and Cadence Study">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+            <defs>
+                <linearGradient id="bgReturn" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#102028"/>
+                    <stop offset="55%" stop-color="#1d3a38"/>
+                    <stop offset="100%" stop-color="#2d5d52"/>
+                </linearGradient>
+                <radialGradient id="pulseGlowReturn" cx="50%" cy="50%" r="60%">
+                    <stop offset="0%" stop-color="#d8f0d9" stop-opacity="0.95"/>
+                    <stop offset="100%" stop-color="#d8f0d9" stop-opacity="0"/>
+                </radialGradient>
+            </defs>
+
+            <rect width="1280" height="720" fill="url(#bgReturn)"/>
+            <text x="640" y="74" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#ecf8ee" font-weight="bold">Study 3 - Return and Cadence</text>
+            <text x="640" y="112" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#cde4d1">Tempo: 52 BPM | Time: 4/4 | Duration: 30 seconds</text>
+
+            <g id="beethoven-portrait-f004" filter="drop-shadow(0 0 5px rgba(255,255,255,0.2))">
+                <rect x="20" y="20" width="180" height="200" fill="none" stroke="#b7dfc7" stroke-width="3" rx="4" opacity="1.0"/>
+                <image x="30" y="30" width="160" height="180" ref="beathoven.PNG" preserveAspectRatio="xMidYMid meet" opacity="1.0"/>
+            </g>
+
+            <g opacity="0.85">
+                <path d="M 250 210 L 340 210 L 295 150 Z" fill="#9fd0b3"><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="2.8s" repeatCount="indefinite"/></path>
+                <path d="M 420 210 L 510 210 L 465 140 Z" fill="#b0dec2"><animateTransform attributeName="transform" type="translate" values="0 0;0 -18;0 0" dur="2.5s" repeatCount="indefinite"/></path>
+                <path d="M 590 210 L 680 210 L 635 128 Z" fill="#c2e8cf"><animateTransform attributeName="transform" type="translate" values="0 0;0 -24;0 0" dur="2.3s" repeatCount="indefinite"/></path>
+                <path d="M 760 210 L 850 210 L 805 140 Z" fill="#b0dec2"><animateTransform attributeName="transform" type="translate" values="0 0;0 -18;0 0" dur="2.6s" repeatCount="indefinite"/></path>
+                <path d="M 930 210 L 1020 210 L 975 150 Z" fill="#9fd0b3"><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="2.9s" repeatCount="indefinite"/></path>
+            </g>
+
+            <path id="beatCurveReturn" d="M 120 430 C 260 320, 420 540, 560 430 C 700 320, 860 540, 1000 430 C 1080 360, 1120 340, 1160 430"
+                  fill="none" stroke="#9ac8b1" stroke-width="10" stroke-linecap="round" stroke-dasharray="26 16">
+                <animate attributeName="stroke-dashoffset" from="0" to="-42" dur="1.1538s" repeatCount="indefinite"/>
+            </path>
+
+            <circle cx="120" cy="430" r="28" fill="url(#pulseGlowReturn)">
+                <animate attributeName="r" values="24;42;24" dur="1.1538s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0.65;0.95;0.65" dur="1.1538s" repeatCount="indefinite"/>
+                <animateMotion dur="1.1538s" repeatCount="indefinite" rotate="auto">
+                    <mpath href="#beatCurveReturn"/>
+                </animateMotion>
+            </circle>
+
+            <circle cx="120" cy="430" r="10" fill="#ebf7ec">
+                <animateMotion dur="1.1538s" repeatCount="indefinite" rotate="auto">
+                    <mpath href="#beatCurveReturn"/>
+                </animateMotion>
+            </circle>
+
+            <g transform="translate(1090 158)">
+                <rect x="-18" y="-12" width="104" height="190" rx="12" fill="#15302b" stroke="#b7dfc7" stroke-width="2" opacity="0.84"/>
+                <path d="M 18 8 L 68 8 L 52 46 L 34 46 Z" fill="none" stroke="#e6f6ea" stroke-width="2"/>
+                <path d="M 34 130 L 52 130 L 68 168 L 18 168 Z" fill="none" stroke="#e6f6ea" stroke-width="2"/>
+                <rect x="35" y="18" width="16" height="24" fill="#dcf1e2">
+                    <animate attributeName="height" from="24" to="2" dur="30s" repeatCount="1" fill="freeze"/>
+                    <animate attributeName="y" from="18" to="40" dur="30s" repeatCount="1" fill="freeze"/>
+                </rect>
+                <rect x="35" y="146" width="16" height="2" fill="#dcf1e2">
+                    <animate attributeName="height" from="2" to="22" dur="30s" repeatCount="1" fill="freeze"/>
+                    <animate attributeName="y" from="146" to="126" dur="30s" repeatCount="1" fill="freeze"/>
+                </rect>
+                <line x1="43" y1="44" x2="43" y2="142" stroke="#dcf1e2" stroke-width="1.5" opacity="0.72"/>
+                <text x="43" y="184" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#e6f6ea">30s</text>
+            </g>
+
+            <text x="640" y="535" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#e3f0e6">Brighter ascending geometry and stronger cadence destination</text>
+            <text x="640" y="576" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#c7dfcc">Moonlight Sonata, Movement I - return and closure study</text>
+            <text x="640" y="608" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#a5c1ac">Distinct closing character with separate harmonic profile.</text>
+            <text x="640" y="690" text-anchor="middle" direction="rtl" unicode-bidi="bidi-override" font-family="Noto Naskh Arabic, Amiri, serif" font-size="22" fill="#d8efe0">الدراسة الثالثة: عودة وقَفلة واضحة</text>
+        </svg>
+    </frame>
+
+    <frame id="f999" duration="6200" label="Conclusion" speech="End of three-part Moonlight study: opening, development, and return cadence.">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+            <defs>
+                <linearGradient id="bgEnd" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#101923"/>
+                    <stop offset="100%" stop-color="#2a3a4f"/>
+                </linearGradient>
+            </defs>
+            <rect width="1280" height="720" fill="url(#bgEnd)"/>
+            <text x="640" y="260" text-anchor="middle" font-family="Georgia, serif" font-size="54" fill="#f2ecde" font-weight="bold">Thank You</text>
+            <text x="640" y="326" text-anchor="middle" font-family="Georgia, serif" font-size="29" fill="#d4e0f1">Moonlight Sonata Three-Study Timeline Complete</text>
+            <text x="640" y="386" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#b5c6dc">Educational reconstruction for synchronized SVG animation and music</text>
+            <text x="640" y="690" text-anchor="middle" direction="rtl" unicode-bidi="bidi-override" font-family="Noto Naskh Arabic, Amiri, serif" font-size="22" fill="#d3e1f2">شكراً للمشاهدة - نهاية الدراسة الثلاثية</text>
+            <g id="beethoven-portrait-f999" filter="drop-shadow(0 0 5px rgba(255,255,255,0.2))">
+                <rect x="20" y="20" width="180" height="200" fill="none" stroke="#a8bfdc" stroke-width="3" rx="4" opacity="1.0"/>
+                <image x="30" y="30" width="160" height="180" ref="beathoven.PNG" preserveAspectRatio="xMidYMid meet" opacity="1.0"/>
+            </g>
+        </svg>
+    </frame>
+
+    <projectAudio sampleRate="48000" bitDepth="24" bpmBase="52" ppq="960">
+        <tempoMap>
+            <tempo atBeat="0" bpm="52" curve="step" />
+        </tempoMap>
+        <meterMap>
+            <meter atBeat="0" num="4" den="4" />
+        </meterMap>
+
+        <orchestra>
+            <instrument id="i_piano" family="keys" name="Moonlight Piano" renderMode="hybrid" midiChannel="1" transpose="0">
+                <range low="A2" high="C6" />
+            </instrument>
+        </orchestra>
+
+        <mix targetLufs="-14" truePeakDb="-1.0">
+            <buses>
+                <bus id="master" role="master" />
+                <bus id="music" role="music" parent="master" />
+            </buses>
+        </mix>
+
+        <tracks>
+            <track id="t_moonlight" instrumentRef="i_piano" busRef="music" gainDb="0" pan="0">
+                <region id="r_main" startBeat="0" lengthBeat="26" frameLinkMode="lockStart" frameRef="f002" startPolicy="frameBoundStrict" startAnchor="frameStart" quantizeTo="none">
+                    <notes>
+                        <note id="n001" pitch="G#4" midi="68" startBeat="0" durationBeat="0.92" velocity="72" articulation="legato" />
+                        <note id="n002" pitch="E4" midi="64" startBeat="1" durationBeat="0.92" velocity="70" articulation="legato" />
+                        <note id="n003" pitch="C#4" midi="61" startBeat="2" durationBeat="0.92" velocity="72" articulation="legato" />
+                        <note id="n004" pitch="G#3" midi="56" startBeat="3" durationBeat="0.92" velocity="68" articulation="legato" />
+                        <note id="n005" pitch="G#4" midi="68" startBeat="4" durationBeat="0.92" velocity="80" articulation="legato" />
+                        <note id="n006" pitch="E4" midi="64" startBeat="5" durationBeat="0.92" velocity="78" articulation="legato" />
+                        <note id="n007" pitch="C#4" midi="61" startBeat="6" durationBeat="0.92" velocity="80" articulation="legato" />
+                        <note id="n008" pitch="G#3" midi="56" startBeat="7" durationBeat="0.92" velocity="76" articulation="legato" />
+                        <note id="n009" pitch="A4" midi="69" startBeat="8" durationBeat="0.92" velocity="88" articulation="legato" />
+                        <note id="n010" pitch="E4" midi="64" startBeat="9" durationBeat="0.92" velocity="80" articulation="legato" />
+                        <note id="n011" pitch="C#4" midi="61" startBeat="10" durationBeat="0.92" velocity="82" articulation="legato" />
+                        <note id="n012" pitch="A3" midi="57" startBeat="11" durationBeat="0.92" velocity="78" articulation="legato" />
+                        <note id="n013" pitch="A4" midi="69" startBeat="12" durationBeat="0.92" velocity="92" articulation="legato" />
+                        <note id="n014" pitch="E4" midi="64" startBeat="13" durationBeat="0.92" velocity="82" articulation="legato" />
+                        <note id="n015" pitch="C#4" midi="61" startBeat="14" durationBeat="0.92" velocity="84" articulation="legato" />
+                        <note id="n016" pitch="A3" midi="57" startBeat="15" durationBeat="0.92" velocity="80" articulation="legato" />
+                        <note id="n017" pitch="G#4" midi="68" startBeat="16" durationBeat="0.92" velocity="82" articulation="legato" />
+                        <note id="n018" pitch="E4" midi="64" startBeat="17" durationBeat="0.92" velocity="78" articulation="legato" />
+                        <note id="n019" pitch="C#4" midi="61" startBeat="18" durationBeat="0.92" velocity="80" articulation="legato" />
+                        <note id="n020" pitch="G#3" midi="56" startBeat="19" durationBeat="0.92" velocity="76" articulation="legato" />
+                        <note id="n021" pitch="G#4" midi="68" startBeat="20" durationBeat="0.92" velocity="84" articulation="legato" />
+                        <note id="n022" pitch="E4" midi="64" startBeat="21" durationBeat="0.92" velocity="80" articulation="legato" />
+                        <note id="n023" pitch="C#4" midi="61" startBeat="22" durationBeat="0.92" velocity="82" articulation="legato" />
+                        <note id="n024" pitch="G#3" midi="56" startBeat="23" durationBeat="0.92" velocity="78" articulation="legato" />
+                        <note id="n025" pitch="F#4" midi="66" startBeat="24" durationBeat="0.92" velocity="86" articulation="tenuto" />
+                        <note id="n026" pitch="D#4" midi="63" startBeat="25" durationBeat="0.92" velocity="90" articulation="tenuto" />
+                    </notes>
+                </region>
+
+                <region id="r_main_dev" startBeat="0" lengthBeat="26" frameLinkMode="lockStart" frameRef="f003" startPolicy="frameBoundStrict" startAnchor="frameStart" quantizeTo="none">
+                    <notes>
+                        <note id="d001" pitch="B4" midi="71" startBeat="0" durationBeat="0.92" velocity="70" articulation="legato" />
+                        <note id="d002" pitch="G#4" midi="68" startBeat="1" durationBeat="0.92" velocity="68" articulation="legato" />
+                        <note id="d003" pitch="E4" midi="64" startBeat="2" durationBeat="0.92" velocity="70" articulation="legato" />
+                        <note id="d004" pitch="B3" midi="59" startBeat="3" durationBeat="0.92" velocity="66" articulation="legato" />
+                        <note id="d005" pitch="A4" midi="69" startBeat="4" durationBeat="0.92" velocity="76" articulation="legato" />
+                        <note id="d006" pitch="F#4" midi="66" startBeat="5" durationBeat="0.92" velocity="74" articulation="legato" />
+                        <note id="d007" pitch="D4" midi="62" startBeat="6" durationBeat="0.92" velocity="74" articulation="legato" />
+                        <note id="d008" pitch="A3" midi="57" startBeat="7" durationBeat="0.92" velocity="70" articulation="legato" />
+                        <note id="d009" pitch="G#4" midi="68" startBeat="8" durationBeat="0.92" velocity="82" articulation="legato" />
+                        <note id="d010" pitch="E4" midi="64" startBeat="9" durationBeat="0.92" velocity="76" articulation="legato" />
+                        <note id="d011" pitch="C#4" midi="61" startBeat="10" durationBeat="0.92" velocity="78" articulation="legato" />
+                        <note id="d012" pitch="G#3" midi="56" startBeat="11" durationBeat="0.92" velocity="72" articulation="legato" />
+                        <note id="d013" pitch="F#4" midi="66" startBeat="12" durationBeat="0.92" velocity="84" articulation="legato" />
+                        <note id="d014" pitch="D#4" midi="63" startBeat="13" durationBeat="0.92" velocity="80" articulation="legato" />
+                        <note id="d015" pitch="B3" midi="59" startBeat="14" durationBeat="0.92" velocity="82" articulation="legato" />
+                        <note id="d016" pitch="F#3" midi="54" startBeat="15" durationBeat="0.92" velocity="76" articulation="legato" />
+                        <note id="d017" pitch="E4" midi="64" startBeat="16" durationBeat="0.92" velocity="78" articulation="legato" />
+                        <note id="d018" pitch="C#4" midi="61" startBeat="17" durationBeat="0.92" velocity="74" articulation="legato" />
+                        <note id="d019" pitch="A3" midi="57" startBeat="18" durationBeat="0.92" velocity="76" articulation="legato" />
+                        <note id="d020" pitch="E3" midi="52" startBeat="19" durationBeat="0.92" velocity="70" articulation="legato" />
+                        <note id="d021" pitch="D#4" midi="63" startBeat="20" durationBeat="0.92" velocity="82" articulation="legato" />
+                        <note id="d022" pitch="B3" midi="59" startBeat="21" durationBeat="0.92" velocity="76" articulation="legato" />
+                        <note id="d023" pitch="G#3" midi="56" startBeat="22" durationBeat="0.92" velocity="78" articulation="legato" />
+                        <note id="d024" pitch="D#3" midi="51" startBeat="23" durationBeat="0.92" velocity="72" articulation="legato" />
+                        <note id="d025" pitch="C#4" midi="61" startBeat="24" durationBeat="0.92" velocity="94" articulation="tenuto" />
+                        <note id="d026" pitch="E4" midi="64" startBeat="25" durationBeat="0.92" velocity="104" articulation="tenuto" />
+                    </notes>
+                </region>
+
+                <region id="r_main_return" startBeat="0" lengthBeat="26" frameLinkMode="lockStart" frameRef="f004" startPolicy="frameBoundStrict" startAnchor="frameStart" quantizeTo="none">
+                    <notes>
+                        <note id="c001" pitch="C#4" midi="61" startBeat="0" durationBeat="0.92" velocity="76" articulation="legato" />
+                        <note id="c002" pitch="E4" midi="64" startBeat="1" durationBeat="0.92" velocity="78" articulation="legato" />
+                        <note id="c003" pitch="G#4" midi="68" startBeat="2" durationBeat="0.92" velocity="80" articulation="legato" />
+                        <note id="c004" pitch="C#5" midi="73" startBeat="3" durationBeat="0.92" velocity="82" articulation="legato" />
+                        <note id="c005" pitch="B4" midi="71" startBeat="4" durationBeat="0.92" velocity="78" articulation="legato" />
+                        <note id="c006" pitch="G#4" midi="68" startBeat="5" durationBeat="0.92" velocity="80" articulation="legato" />
+                        <note id="c007" pitch="E4" midi="64" startBeat="6" durationBeat="0.92" velocity="82" articulation="legato" />
+                        <note id="c008" pitch="C#4" midi="61" startBeat="7" durationBeat="0.92" velocity="78" articulation="legato" />
+                        <note id="c009" pitch="D#4" midi="63" startBeat="8" durationBeat="0.92" velocity="84" articulation="legato" />
+                        <note id="c010" pitch="F#4" midi="66" startBeat="9" durationBeat="0.92" velocity="86" articulation="legato" />
+                        <note id="c011" pitch="B4" midi="71" startBeat="10" durationBeat="0.92" velocity="88" articulation="legato" />
+                        <note id="c012" pitch="D#5" midi="75" startBeat="11" durationBeat="0.92" velocity="90" articulation="legato" />
+                        <note id="c013" pitch="C#5" midi="73" startBeat="12" durationBeat="0.92" velocity="86" articulation="legato" />
+                        <note id="c014" pitch="A4" midi="69" startBeat="13" durationBeat="0.92" velocity="82" articulation="legato" />
+                        <note id="c015" pitch="E4" midi="64" startBeat="14" durationBeat="0.92" velocity="84" articulation="legato" />
+                        <note id="c016" pitch="C#4" midi="61" startBeat="15" durationBeat="0.92" velocity="80" articulation="legato" />
+                        <note id="c017" pitch="B3" midi="59" startBeat="16" durationBeat="0.92" velocity="82" articulation="legato" />
+                        <note id="c018" pitch="D#4" midi="63" startBeat="17" durationBeat="0.92" velocity="84" articulation="legato" />
+                        <note id="c019" pitch="G#4" midi="68" startBeat="18" durationBeat="0.92" velocity="86" articulation="legato" />
+                        <note id="c020" pitch="B4" midi="71" startBeat="19" durationBeat="0.92" velocity="88" articulation="legato" />
+                        <note id="c021" pitch="C#5" midi="73" startBeat="20" durationBeat="0.92" velocity="90" articulation="legato" />
+                        <note id="c022" pitch="B4" midi="71" startBeat="21" durationBeat="0.92" velocity="86" articulation="legato" />
+                        <note id="c023" pitch="G#4" midi="68" startBeat="22" durationBeat="0.92" velocity="88" articulation="legato" />
+                        <note id="c024" pitch="E4" midi="64" startBeat="23" durationBeat="0.92" velocity="90" articulation="legato" />
+                        <note id="c025" pitch="C#5" midi="73" startBeat="24" durationBeat="0.92" velocity="104" articulation="tenuto" />
+                        <note id="c026" pitch="E5" midi="76" startBeat="25" durationBeat="0.92" velocity="114" articulation="tenuto" />
+                    </notes>
+                </region>
+            </track>
+
+            <track id="t_moonlight_arp_a" instrumentRef="i_piano" busRef="music" gainDb="-8" pan="-8">
+                <region id="r_arp_a" startBeat="0" lengthBeat="26" frameLinkMode="lockStart" frameRef="f002" startPolicy="frameBoundStrict" startAnchor="frameStart" quantizeTo="none">
+                    <notes>
+                        <note id="a001" pitch="G#4" midi="68" startBeat="0.33" durationBeat="0.30" velocity="54" articulation="legato" />
+                        <note id="a002" pitch="C#5" midi="73" startBeat="1.33" durationBeat="0.30" velocity="66" articulation="legato" />
+                        <note id="a003" pitch="E5" midi="76" startBeat="2.33" durationBeat="0.30" velocity="68" articulation="legato" />
+                        <note id="a004" pitch="G#4" midi="68" startBeat="3.33" durationBeat="0.30" velocity="64" articulation="legato" />
+                        <note id="a005" pitch="C#5" midi="73" startBeat="4.33" durationBeat="0.30" velocity="66" articulation="legato" />
+                        <note id="a006" pitch="E5" midi="76" startBeat="5.33" durationBeat="0.30" velocity="68" articulation="legato" />
+                        <note id="a007" pitch="G#4" midi="68" startBeat="6.33" durationBeat="0.30" velocity="64" articulation="legato" />
+                        <note id="a008" pitch="C#5" midi="73" startBeat="7.33" durationBeat="0.30" velocity="66" articulation="legato" />
+                        <note id="a009" pitch="E5" midi="76" startBeat="8.33" durationBeat="0.30" velocity="66" articulation="legato" />
+                        <note id="a010" pitch="A4" midi="69" startBeat="9.33" durationBeat="0.30" velocity="67" articulation="legato" />
+                        <note id="a011" pitch="C#5" midi="73" startBeat="10.33" durationBeat="0.30" velocity="68" articulation="legato" />
+                        <note id="a012" pitch="E5" midi="76" startBeat="11.33" durationBeat="0.30" velocity="70" articulation="legato" />
+                        <note id="a013" pitch="A4" midi="69" startBeat="12.33" durationBeat="0.30" velocity="67" articulation="legato" />
+                        <note id="a014" pitch="C#5" midi="73" startBeat="13.33" durationBeat="0.30" velocity="68" articulation="legato" />
+                        <note id="a015" pitch="E5" midi="76" startBeat="14.33" durationBeat="0.30" velocity="70" articulation="legato" />
+                        <note id="a016" pitch="A4" midi="69" startBeat="15.33" durationBeat="0.30" velocity="67" articulation="legato" />
+                        <note id="a017" pitch="G#4" midi="68" startBeat="16.33" durationBeat="0.30" velocity="62" articulation="legato" />
+                        <note id="a018" pitch="C#5" midi="73" startBeat="17.33" durationBeat="0.30" velocity="66" articulation="legato" />
+                        <note id="a019" pitch="E5" midi="76" startBeat="18.33" durationBeat="0.30" velocity="68" articulation="legato" />
+                        <note id="a020" pitch="G#4" midi="68" startBeat="19.33" durationBeat="0.30" velocity="65" articulation="legato" />
+                        <note id="a021" pitch="C#5" midi="73" startBeat="20.33" durationBeat="0.30" velocity="66" articulation="legato" />
+                        <note id="a022" pitch="E5" midi="76" startBeat="21.33" durationBeat="0.30" velocity="68" articulation="legato" />
+                        <note id="a023" pitch="G#4" midi="68" startBeat="22.33" durationBeat="0.30" velocity="65" articulation="legato" />
+                        <note id="a024" pitch="C#5" midi="73" startBeat="23.33" durationBeat="0.30" velocity="66" articulation="legato" />
+                        <note id="a025" pitch="F#4" midi="66" startBeat="24.33" durationBeat="0.30" velocity="76" articulation="tenuto" />
+                        <note id="a026" pitch="B4" midi="71" startBeat="25.33" durationBeat="0.30" velocity="84" articulation="tenuto" />
+                    </notes>
+                </region>
+            </track>
+
+            <track id="t_moonlight_arp_b" instrumentRef="i_piano" busRef="music" gainDb="-9" pan="10">
+                <region id="r_arp_b" startBeat="0" lengthBeat="26" frameLinkMode="lockStart" frameRef="f002" startPolicy="frameBoundStrict" startAnchor="frameStart" quantizeTo="none">
+                    <notes>
+                        <note id="b001" pitch="E5" midi="76" startBeat="0.66" durationBeat="0.30" velocity="50" articulation="legato" />
+                        <note id="b002" pitch="G#4" midi="68" startBeat="1.66" durationBeat="0.30" velocity="60" articulation="legato" />
+                        <note id="b003" pitch="C#5" midi="73" startBeat="2.66" durationBeat="0.30" velocity="62" articulation="legato" />
+                        <note id="b004" pitch="E5" midi="76" startBeat="3.66" durationBeat="0.30" velocity="64" articulation="legato" />
+                        <note id="b005" pitch="G#4" midi="68" startBeat="4.66" durationBeat="0.30" velocity="60" articulation="legato" />
+                        <note id="b006" pitch="C#5" midi="73" startBeat="5.66" durationBeat="0.30" velocity="62" articulation="legato" />
+                        <note id="b007" pitch="E5" midi="76" startBeat="6.66" durationBeat="0.30" velocity="64" articulation="legato" />
+                        <note id="b008" pitch="G#4" midi="68" startBeat="7.66" durationBeat="0.30" velocity="60" articulation="legato" />
+                        <note id="b009" pitch="E5" midi="76" startBeat="8.66" durationBeat="0.30" velocity="62" articulation="legato" />
+                        <note id="b010" pitch="A4" midi="69" startBeat="9.66" durationBeat="0.30" velocity="63" articulation="legato" />
+                        <note id="b011" pitch="C#5" midi="73" startBeat="10.66" durationBeat="0.30" velocity="64" articulation="legato" />
+                        <note id="b012" pitch="E5" midi="76" startBeat="11.66" durationBeat="0.30" velocity="66" articulation="legato" />
+                        <note id="b013" pitch="A4" midi="69" startBeat="12.66" durationBeat="0.30" velocity="63" articulation="legato" />
+                        <note id="b014" pitch="C#5" midi="73" startBeat="13.66" durationBeat="0.30" velocity="64" articulation="legato" />
+                        <note id="b015" pitch="E5" midi="76" startBeat="14.66" durationBeat="0.30" velocity="66" articulation="legato" />
+                        <note id="b016" pitch="A4" midi="69" startBeat="15.66" durationBeat="0.30" velocity="63" articulation="legato" />
+                        <note id="b017" pitch="E5" midi="76" startBeat="16.66" durationBeat="0.30" velocity="61" articulation="legato" />
+                        <note id="b018" pitch="G#4" midi="68" startBeat="17.66" durationBeat="0.30" velocity="62" articulation="legato" />
+                        <note id="b019" pitch="C#5" midi="73" startBeat="18.66" durationBeat="0.30" velocity="64" articulation="legato" />
+                        <note id="b020" pitch="E5" midi="76" startBeat="19.66" durationBeat="0.30" velocity="64" articulation="legato" />
+                        <note id="b021" pitch="G#4" midi="68" startBeat="20.66" durationBeat="0.30" velocity="62" articulation="legato" />
+                        <note id="b022" pitch="C#5" midi="73" startBeat="21.66" durationBeat="0.30" velocity="64" articulation="legato" />
+                        <note id="b023" pitch="E5" midi="76" startBeat="22.66" durationBeat="0.30" velocity="64" articulation="legato" />
+                        <note id="b024" pitch="G#4" midi="68" startBeat="23.66" durationBeat="0.30" velocity="62" articulation="legato" />
+                        <note id="b025" pitch="D#5" midi="75" startBeat="24.66" durationBeat="0.30" velocity="74" articulation="tenuto" />
+                        <note id="b026" pitch="F#4" midi="66" startBeat="25.66" durationBeat="0.30" velocity="82" articulation="tenuto" />
+                    </notes>
+                </region>
+            </track>
+
+            <track id="t_moonlight_bass_pedal" instrumentRef="i_piano" busRef="music" gainDb="-3" pan="0">
+                <region id="r_bass_pedal" startBeat="0" lengthBeat="26" frameLinkMode="lockStart" frameRef="f002" startPolicy="frameBoundStrict" startAnchor="frameStart" quantizeTo="none">
+                    <notes>
+                        <note id="p001" pitch="C#2" midi="37" startBeat="0" durationBeat="3.80" velocity="58" articulation="tenuto" />
+                        <note id="p002" pitch="G#1" midi="32" startBeat="4" durationBeat="3.80" velocity="62" articulation="tenuto" />
+                        <note id="p003" pitch="A1" midi="33" startBeat="8" durationBeat="3.80" velocity="68" articulation="tenuto" />
+                        <note id="p004" pitch="E2" midi="40" startBeat="12" durationBeat="3.80" velocity="64" articulation="tenuto" />
+                        <note id="p005" pitch="C#2" midi="37" startBeat="16" durationBeat="3.80" velocity="66" articulation="tenuto" />
+                        <note id="p006" pitch="G#1" midi="32" startBeat="20" durationBeat="3.80" velocity="63" articulation="tenuto" />
+                        <note id="p007" pitch="B1" midi="35" startBeat="24" durationBeat="1.90" velocity="74" articulation="tenuto" />
+                    </notes>
+                </region>
+                <region id="r_bass_dev" startBeat="0" lengthBeat="26" frameLinkMode="lockStart" frameRef="f003" startPolicy="frameBoundStrict" startAnchor="frameStart" quantizeTo="none">
+                    <notes>
+                        <note id="q001" pitch="E2" midi="40" startBeat="0" durationBeat="3.80" velocity="60" articulation="tenuto" />
+                        <note id="q002" pitch="B1" midi="35" startBeat="4" durationBeat="3.80" velocity="64" articulation="tenuto" />
+                        <note id="q003" pitch="A1" midi="33" startBeat="8" durationBeat="3.80" velocity="68" articulation="tenuto" />
+                        <note id="q004" pitch="F#1" midi="30" startBeat="12" durationBeat="3.80" velocity="66" articulation="tenuto" />
+                        <note id="q005" pitch="E1" midi="28" startBeat="16" durationBeat="3.80" velocity="70" articulation="tenuto" />
+                        <note id="q006" pitch="B1" midi="35" startBeat="20" durationBeat="3.80" velocity="72" articulation="tenuto" />
+                        <note id="q007" pitch="C#2" midi="37" startBeat="24" durationBeat="1.90" velocity="80" articulation="tenuto" />
+                    </notes>
+                </region>
+                <region id="r_bass_return" startBeat="0" lengthBeat="26" frameLinkMode="lockStart" frameRef="f004" startPolicy="frameBoundStrict" startAnchor="frameStart" quantizeTo="none">
+                    <notes>
+                        <note id="r001" pitch="C#2" midi="37" startBeat="0" durationBeat="3.80" velocity="64" articulation="tenuto" />
+                        <note id="r002" pitch="A1" midi="33" startBeat="4" durationBeat="3.80" velocity="66" articulation="tenuto" />
+                        <note id="r003" pitch="E2" midi="40" startBeat="8" durationBeat="3.80" velocity="70" articulation="tenuto" />
+                        <note id="r004" pitch="B1" midi="35" startBeat="12" durationBeat="3.80" velocity="72" articulation="tenuto" />
+                        <note id="r005" pitch="G#1" midi="32" startBeat="16" durationBeat="3.80" velocity="74" articulation="tenuto" />
+                        <note id="r006" pitch="B1" midi="35" startBeat="20" durationBeat="3.80" velocity="78" articulation="tenuto" />
+                        <note id="r007" pitch="C#2" midi="37" startBeat="24" durationBeat="1.90" velocity="86" articulation="tenuto" />
+                    </notes>
+                </region>
+            </track>
+
+            <track id="t_moonlight_melody_accent" instrumentRef="i_piano" busRef="music" gainDb="-3" pan="4">
+                <region id="r_melody_accent" startBeat="0" lengthBeat="26" frameLinkMode="lockStart" frameRef="f002" startPolicy="frameBoundStrict" startAnchor="frameStart" quantizeTo="none">
+                    <notes>
+                        <note id="m001" pitch="E5" midi="76" startBeat="2.5" durationBeat="0.62" velocity="74" articulation="tenuto" />
+                        <note id="m002" pitch="F#5" midi="78" startBeat="6.5" durationBeat="0.62" velocity="72" articulation="tenuto" />
+                        <note id="m003" pitch="E5" midi="76" startBeat="10.5" durationBeat="0.62" velocity="82" articulation="tenuto" />
+                        <note id="m004" pitch="G#5" midi="80" startBeat="14.5" durationBeat="0.62" velocity="80" articulation="tenuto" />
+                        <note id="m005" pitch="E5" midi="76" startBeat="18.5" durationBeat="0.62" velocity="86" articulation="tenuto" />
+                        <note id="m006" pitch="D#5" midi="75" startBeat="22.5" durationBeat="0.62" velocity="82" articulation="tenuto" />
+                    </notes>
+                </region>
+                <region id="r_melody_dev" startBeat="0" lengthBeat="26" frameLinkMode="lockStart" frameRef="f003" startPolicy="frameBoundStrict" startAnchor="frameStart" quantizeTo="none">
+                    <notes>
+                        <note id="u001" pitch="B4" midi="71" startBeat="1.5" durationBeat="0.62" velocity="70" articulation="tenuto" />
+                        <note id="u002" pitch="A4" midi="69" startBeat="5.5" durationBeat="0.62" velocity="74" articulation="tenuto" />
+                        <note id="u003" pitch="G#4" midi="68" startBeat="9.5" durationBeat="0.62" velocity="78" articulation="tenuto" />
+                        <note id="u004" pitch="F#4" midi="66" startBeat="13.5" durationBeat="0.62" velocity="82" articulation="tenuto" />
+                        <note id="u005" pitch="E4" midi="64" startBeat="17.5" durationBeat="0.62" velocity="88" articulation="tenuto" />
+                        <note id="u006" pitch="C#5" midi="73" startBeat="23.5" durationBeat="0.90" velocity="98" articulation="tenuto" />
+                    </notes>
+                </region>
+                <region id="r_melody_return" startBeat="0" lengthBeat="26" frameLinkMode="lockStart" frameRef="f004" startPolicy="frameBoundStrict" startAnchor="frameStart" quantizeTo="none">
+                    <notes>
+                        <note id="v001" pitch="G#4" midi="68" startBeat="1.5" durationBeat="0.62" velocity="78" articulation="tenuto" />
+                        <note id="v002" pitch="B4" midi="71" startBeat="5.5" durationBeat="0.62" velocity="82" articulation="tenuto" />
+                        <note id="v003" pitch="C#5" midi="73" startBeat="9.5" durationBeat="0.62" velocity="86" articulation="tenuto" />
+                        <note id="v004" pitch="E5" midi="76" startBeat="13.5" durationBeat="0.62" velocity="92" articulation="tenuto" />
+                        <note id="v005" pitch="D#5" midi="75" startBeat="17.5" durationBeat="0.62" velocity="96" articulation="tenuto" />
+                        <note id="v006" pitch="E5" midi="76" startBeat="23.5" durationBeat="0.90" velocity="108" articulation="tenuto" />
+                    </notes>
+                </region>
+            </track>
+        </tracks>
+    </projectAudio>
+</svgSequence>
