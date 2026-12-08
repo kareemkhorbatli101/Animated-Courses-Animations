@@ -1,0 +1,3 @@
+/* esm.sh - compromise@14.21.0/src/1-one/tag/methods/unTag */
+import o from"./compromise@14.21.0_es2022_src_API_debug_debug.mjs";import u from"./compromise@14.21.0_es2022_src_1-one_tag_methods__lib.mjs";var g=function(r,t,s,f="untag"){t=t.trim().replace(/^#/,"");let l=u(s[t]?.children);for(let n=0;n<r.length;n+=1){let e=r[n];if(e.frozen===!0)continue;let i=o.tags?o.before(e):null;if(t==="*"){e.tags.clear(),i&&o.log(e,i,f);continue}if(l.size>0)for(let c of e.tags)l.has(c)&&e.tags.delete(c);e.tags.delete(t),i&&o.log(e,i,f)}},h=g;export{h as default};
+//# sourceMappingURL=unTag.mjs.map

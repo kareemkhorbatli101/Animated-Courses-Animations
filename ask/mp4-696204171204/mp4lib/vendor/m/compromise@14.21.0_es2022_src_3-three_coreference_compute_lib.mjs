@@ -1,0 +1,3 @@
+/* esm.sh - compromise@14.21.0/src/3-three/coreference/compute/lib */
+var o="(he|him|his)",h="(she|her|hers)",s="(they|them|their|theirs)",f=function(n,e){let t=e.match(n);if(t.found){let r=t.pronouns().refersTo();if(r.found)return r}return e.none()},i=function(n){if(!n.found)return n;let[e]=n.fullPointer[0];return e&&e>0?n.update([[e-1]]):n.none()};export{f as findChained,o as he,i as prevSentence,h as she,s as they};
+//# sourceMappingURL=lib.mjs.map

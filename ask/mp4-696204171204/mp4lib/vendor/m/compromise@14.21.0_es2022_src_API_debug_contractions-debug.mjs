@@ -1,0 +1,3 @@
+/* esm.sh - compromise@14.21.0/src/API/debug/contractions-debug */
+import o from"./compromise@14.21.0_es2022_src_API_debug_debug.mjs";import{yellow as r}from"./compromise@14.21.0_es2022_src_API__color.mjs";var s=(t,e)=>{if(!o.contractions||o.word&&o.word!==(t.normal||t.text).toLowerCase())return;o.rule=void 0;let n=e?"["+e.map(i=>r(`'${i}'`)).join(", ")+"]":"possessive (kept)";console.log(`${o.prefix||"   "}${r(JSON.stringify(t.text))} \u2192  ${n}`)},f=s;export{f as default};
+//# sourceMappingURL=contractions-debug.mjs.map

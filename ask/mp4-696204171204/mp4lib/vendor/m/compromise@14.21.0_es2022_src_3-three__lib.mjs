@@ -1,0 +1,3 @@
+/* esm.sh - compromise@14.21.0/src/3-three/_lib */
+var n=(t,e)=>{t.prototype.viewType=e,t.prototype.update=function(o){let s=new this.constructor(this.document,o);return s._cache=this._cache,s.world=this.world,s}},h={tags:!0},p=(t,e,o,s)=>{let c=typeof e=="object"?e:{};return t.getNth(e).map(a=>{let r=a.toView().json(c)[0];return r[o]=s(a),r},[])},l=t=>t.json({normal:!0,terms:!1,text:!1}).map(e=>e.normal),u="(let|lets|make|makes|made|help|helps|helped|see|sees|saw|watch|watched|hear|heard|have|has|had|feel|felt)";var d=n;export{u as causative,d as default,p as jsonWith,h as keepTags,l as toArray};
+//# sourceMappingURL=_lib.mjs.map

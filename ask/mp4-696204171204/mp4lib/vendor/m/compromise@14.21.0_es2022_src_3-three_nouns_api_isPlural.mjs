@@ -1,0 +1,3 @@
+/* esm.sh - compromise@14.21.0/src/3-three/nouns/api/isPlural */
+var r="(#Pron|#Place|#Val|#Pers|#Uncountable|#Month|#WeekDay|#Holiday|#Poss)",s=function(e,t){if(t.has("#Plur")||e.has("#NN and #NN")||e.has("(we|they)"))return!0;if(t.has(r)||e.has("#Sing"))return!1;let n=t.text("normal");return n.length>3&&n.endsWith("s")&&!n.endsWith("ss")},a=s;export{a as default};
+//# sourceMappingURL=isPlural.mjs.map

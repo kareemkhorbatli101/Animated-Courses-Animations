@@ -1,0 +1,3 @@
+/* esm.sh - efrt@2.9.0/src/encoding */
+var f="0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ",d=f.split("").reduce(function(e,t,r){return e[t]=r,e},{}),u=function(e){if(f[e]!==void 0)return f[e];let t=1,r=36,o="";for(;e>=r;e-=r,t++,r*=36);for(;t>0;t--){let n=e%36;o=String.fromCharCode((n<10?48:55)+n)+o,e=(e-n)/36}return o},A=function(e){if(d[e]!==void 0)return d[e];let t=0,r=1,o=36,n=1;for(;r<e.length;t+=o,r++,o*=36);for(let l=e.length-1;l>=0;l--,n*=36){let c=e.charCodeAt(l)-48;c>10&&(c-=7),t+=c*n}return t},i={toAlphaCode:u,fromAlphaCode:A};export{i as default};
+//# sourceMappingURL=encoding.mjs.map

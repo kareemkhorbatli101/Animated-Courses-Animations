@@ -1,0 +1,3 @@
+/* esm.sh - compromise@14.21.0/src/3-three/verbs/api/conjugate/inflect */
+import{getTense as o}from"./compromise@14.21.0_es2022_src_3-three_verbs_api_lib.mjs";import{Inf as m,Participle as f}from"./compromise@14.21.0_es2022_src_2-two_preTagger_tagSet__lib.mjs";var s=(e,t="normal")=>e.methods.two.transform.verb.toInfinitive(e.text(t),e.model,o(e)),a=(e,t,i)=>{let n=s(e,i);if(t===m)return n;let r=e.methods.two.transform.verb.conjugate(n,e.model);return r[t]||(t===f?r.PastTense:void 0)};export{s as infinitive,a as inflect};
+//# sourceMappingURL=inflect.mjs.map

@@ -1,0 +1,3 @@
+/* esm.sh - compromise@14.21.0/src/1-one/tokenize/methods/web */
+var o=/^[\w.!#$%&'*+/=?^`{|}~-]+@(?:[\w-]+\.)+[a-z]{2,}$/i,s=/^(?:https?:(?:\/\/)?|www\.)(?:[a-z0-9-]+\.)+[a-z]{2,}(?::[0-9]+)?(?:[/?#]\S*)?$/i,l=/^(?:[a-z0-9-]+\.)+(?:com|net|gov|org|ly|edu|info|biz|dev|ru|jp|de|in|uk|br|io|ai)(?::[0-9]+)?(?:[/?#]\S*)?$/i,r=function(e){if(!e.includes("."))return!1;let t=0,i=e.length;for(;t<i&&/[\s("'“‘<]/.test(e[t]);)t++;for(;i>t&&/[\s).,!?:;"'”’>]/.test(e[i-1]);)i--;let n=e.slice(t,i);return o.test(n)||s.test(n)||l.test(n)};export{l as bareUrl,o as email,s as explicitUrl,r as isWebToken};
+//# sourceMappingURL=web.mjs.map

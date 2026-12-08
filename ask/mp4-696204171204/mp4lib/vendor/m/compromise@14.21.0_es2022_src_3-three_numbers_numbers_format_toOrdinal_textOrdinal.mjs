@@ -1,0 +1,3 @@
+/* esm.sh - compromise@14.21.0/src/3-three/numbers/numbers/format/toOrdinal/textOrdinal */
+import r from"./compromise@14.21.0_es2022_src_3-three_numbers_numbers_format_toText_index.mjs";import{ordinal as e}from"./compromise@14.21.0_es2022_src_3-three_numbers_numbers__words.mjs";var n=o=>{let t=r(o).split(" ");return t[t.length-1]=e(t[t.length-1]),t.join(" ")},a=n;export{a as default};
+//# sourceMappingURL=textOrdinal.mjs.map
