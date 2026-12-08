@@ -1,0 +1,3 @@
+/* esm.sh - compromise@14.21.0/src/2-two/postTagger/model/_lib */
+import e from"./compromise@14.21.0_es2022_src_2-two_preTagger_tagSet_aliases.mjs";var i=(t,s=!1)=>{if(Array.isArray(t))return t.map(r=>i(r,s));if(typeof t!="string")return t;let p=s?/#?[a-z][a-z0-9]*/gi:/#[a-z][a-z0-9]*/gi;return t.replace(p,r=>{let a=r.startsWith("#")?"#":"",n=r.slice(a.length);return a+(Object.hasOwn(e,n)?e[n]:n)})},f=i;export{f as default};
+//# sourceMappingURL=_lib.mjs.map

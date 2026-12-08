@@ -1,0 +1,3 @@
+/* esm.sh - compromise@14.21.0/src/3-three/nouns/api/_lib */
+import{matchCase as u}from"./compromise@14.21.0_es2022_src_1-one_change_api_lib__case.mjs";var h=function(s){return s.docs.forEach(t=>{t.forEach(o=>{o.chunk="Noun"})}),s},e=s=>/^['’] /.test(s.post),c=s=>s.has("#Poss")||s.docs.some(t=>t.some(e)),n=s=>/^\p{Lu}{2,}s$/u.test(s.text("trim")),r=s=>c(s)||n(s)||s.text().includes("/");export{e as hasApostrophe,r as isFixed,c as isPossessive,u as matchCase,h as setChunk};
+//# sourceMappingURL=_lib.mjs.map

@@ -1,0 +1,3 @@
+/* esm.sh - compromise@14.21.0/src/3-three/numbers/numbers/_words */
+var i="zero one two three four five six seven eight nine".split(" "),s="ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split(" "),o="twenty thirty forty fifty sixty seventy eighty ninety".split(" "),l="hundred thousand million billion trillion quadrillion quintillion sextillion septillion".split(" "),t={one:"first",two:"second",three:"third",five:"fifth",eight:"eighth",nine:"ninth",twelve:"twelfth"},r=e=>t[e]||e.replace(/y$/,"ie")+"th",f=e=>/1[123]$/.test(e)?"th":{1:"st",2:"nd",3:"rd"}[e.slice(-1)]||"th",h=e=>+("1e"+e);export{l as bigs,i as ones,f as ordSuffix,r as ordinal,h as pow10,s as teens,o as tens};
+//# sourceMappingURL=_words.mjs.map
