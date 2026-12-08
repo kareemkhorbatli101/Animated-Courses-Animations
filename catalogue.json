@@ -90,8 +90,8 @@
   }
  ],
  "ask": {
-  "bundle": "ask/svq-ask-92100890b0ab.js",
-  "player": "ask/svgseq-player-6ba6af0fb5ee.js",
+  "bundle": "ask/svq-ask-25d3e8f90dab.js",
+  "player": "ask/svgseq-player-fd73a3e5be34.js",
   "badge": "ask/badge-cf7cfc5cbc8b.png",
   "page": "animations/ask/index.html"
  }
