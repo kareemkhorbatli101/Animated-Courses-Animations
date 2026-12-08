@@ -88,5 +88,11 @@
    "mp4_sha256": "d6cec6da549ba38cbb1bc613db6561978debbd152ecb5fcd1679d04a12ea8de2",
    "badge_sha256": "cf7cfc5cbc8bff8ccf311c0de99ffbffc10700f88c8ed2b8634270c1d2d2fe2f"
   }
- ]
+ ],
+ "ask": {
+  "bundle": "ask/svq-ask-92100890b0ab.js",
+  "player": "ask/svgseq-player-6ba6af0fb5ee.js",
+  "badge": "ask/badge-cf7cfc5cbc8b.png",
+  "page": "animations/ask/index.html"
+ }
 }
