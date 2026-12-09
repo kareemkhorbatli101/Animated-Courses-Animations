@@ -1,3 +1,0 @@
-/* esm.sh - compromise@14.21.0/src/1-one/change/api/lib/_case */
-var s=e=>/^\p{Lu}[\p{Ll}'’]/u.test(e)||/^\p{Lu}$/u.test(e),p=e=>e.replace(/^\p{Ll}/u,t=>t.toUpperCase()),o=e=>e.replace(/^\p{Lu}/u,t=>t.toLowerCase()),u=(e,t)=>e.length>1&&e===e.toUpperCase()&&e!==e.toLowerCase()?t.toUpperCase():/^\p{Lu}/u.test(e)?p(t):t;export{s as isTitleCase,u as matchCase,o as toLowerCase,p as toTitleCase};
-//# sourceMappingURL=_case.mjs.map

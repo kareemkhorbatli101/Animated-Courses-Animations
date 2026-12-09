@@ -1,3 +1,0 @@
-/* esm.sh - compromise@14.21.0/src/1-one/pointers/api/lib/_lib */
-var c=function(t,e){if(t[0]!==e[0])return!1;let[,n,o]=t,[,r,u]=e;return n<=r&&o>r||r<=n&&u>n},i=function(t){let e=t[0][1],n=t[0][2];return t.forEach(o=>{o[1]<e&&(e=o[1]),o[2]>n&&(n=o[2])}),[t[0][0],e,n]},s=function(t){let e={};return t.forEach(n=>{e[n[0]]||=[],e[n[0]].push(n)}),e},f=function(t){let e={};for(let n=0;n<t.length;n+=1)e[t[n].join(",")]=t[n];return Object.values(e)},a=(t,e,n)=>typeof t=="string"||Array.isArray(t)?e.match(t,n):t||e.none();export{c as doesOverlap,a as getDoc,i as getExtent,s as indexN,f as uniquePtrs};
-//# sourceMappingURL=_lib.mjs.map

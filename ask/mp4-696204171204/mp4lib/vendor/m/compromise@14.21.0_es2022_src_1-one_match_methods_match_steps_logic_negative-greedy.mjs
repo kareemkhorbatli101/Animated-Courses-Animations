@@ -1,3 +1,0 @@
-/* esm.sh - compromise@14.21.0/src/1-one/match/methods/match/steps/logic/negative-greedy */
-import{matchAt as o}from"./compromise@14.21.0_es2022_src_1-one_match_methods_match__lib.mjs";var u=function(i,f,e){let n=0;for(let r=i.t;r<i.terms.length;r+=1){let t=o(i,f,r);if(t||e&&(t=o(i,e,r),t)||(n+=1,f.max!==void 0&&n===f.max))break}return n===0?f.optional===!0:f.min&&f.min>n?!1:(i.t+=n,!0)},l=u;export{l as default};
-//# sourceMappingURL=negative-greedy.mjs.map

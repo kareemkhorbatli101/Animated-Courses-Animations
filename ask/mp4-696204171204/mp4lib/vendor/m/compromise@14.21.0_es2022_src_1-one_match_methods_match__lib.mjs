@@ -1,3 +1,0 @@
-/* esm.sh - compromise@14.21.0/src/1-one/match/methods/match/_lib */
-import p from"./compromise@14.21.0_es2022_src_1-one_match_methods_match_term_doesMatch.mjs";var u=function(o,r){return o.groups||(o.groups={}),o.groups[o.inGroup]||(o.groups[o.inGroup]={start:r,length:0}),o.groups[o.inGroup]},g=function(o,r){o.hasGroup===!0&&o.t>r&&(u(o,r).length+=o.t-r)},e=(o,r,n)=>p(o.terms[n],r,o.start_i+n,o.phrase_length),c=o=>({...o,start:!1,end:!1}),h=o=>o.filter(r=>r.optional!==!0&&r.negative!==!0).length;export{u as getGroup,h as getMinLength,g as logGroup,e as matchAt,c as noAnchors};
-//# sourceMappingURL=_lib.mjs.map

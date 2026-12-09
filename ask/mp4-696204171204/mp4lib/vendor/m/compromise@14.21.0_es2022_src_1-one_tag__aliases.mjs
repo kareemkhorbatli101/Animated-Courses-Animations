@@ -1,3 +1,0 @@
-/* esm.sh - compromise@14.21.0/src/1-one/tag/_aliases */
-var f=(t,i)=>{let e=Object.create(null);return Object.keys(t).forEach(o=>{e[o]=o}),Object.keys(t).forEach(o=>{let c=t[o];(c.aliases===void 0?[c.alias]:[c.aliases].flat()).forEach(r=>{if(r==null)return;if(typeof r!="string"||!/^[\p{L}_][\p{L}\p{M}\p{N}_-]*$/u.test(r))throw new Error(`compromise: invalid alias for '#${o}'`);(i?[r,i(r)]:[r]).forEach(s=>{if(Object.hasOwn(t,s)){if(s!==r&&s!==o)throw new Error(`compromise: tag alias '${r}' normalizes to '#${s}'`);return}if(e[s]&&e[s]!==o)throw new Error(`compromise: duplicate tag alias '${s}'`);e[s]=o})})}),e},u=f;export{u as default};
-//# sourceMappingURL=_aliases.mjs.map

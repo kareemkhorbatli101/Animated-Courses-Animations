@@ -1,3 +1,0 @@
-/* esm.sh - compromise@14.21.0/src/2-two/lazy/plugin */
-var a=function(t){return Object.keys(t.hooks).filter(e=>!e.startsWith("#")&&!e.startsWith("%"))},h=function(t,e){let n=a(e);if(n.length===0)return t;t._cache||t.cache();let c=t._cache;return t.filter((o,s)=>n.some(i=>c[s].has(i)))},r=h;var f=function(t,e){let n=e;typeof e=="string"&&(n=this.buildNet([{match:e}]));let c=this.tokenize(t),o=r(c,n);return o.found?(o.compute(["index","tagger"]),o.match(e)):c.none()},l={lib:{lazy:f}};export{l as default};
-//# sourceMappingURL=plugin.mjs.map

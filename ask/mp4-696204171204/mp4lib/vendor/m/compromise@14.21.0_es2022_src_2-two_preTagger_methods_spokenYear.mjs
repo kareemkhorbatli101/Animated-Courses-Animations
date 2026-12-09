@@ -1,3 +1,0 @@
-/* esm.sh - compromise@14.21.0/src/2-two/preTagger/methods/spokenYear */
-var s={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9},n={ten:10,eleven:11,twelve:12,thirteen:13,fourteen:14,fifteen:15,sixteen:16,seventeen:17,eighteen:18,nineteen:19,twenty:20,thirty:30,forty:40,fourty:40},o=/['’]s$/,f=function(t){let[r,e,i]=[...t.slice(0,-1),t.at(-1).replace(o,"")];return r!=="twenty"||!Object.hasOwn(n,e)?null:t.length===2?2e3+n[e]:t.length===3&&(e==="twenty"||e==="thirty")&&Object.hasOwn(s,i)?2e3+n[e]+s[i]:null},c=f;export{c as default};
-//# sourceMappingURL=spokenYear.mjs.map
